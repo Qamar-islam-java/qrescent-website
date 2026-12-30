@@ -56,6 +56,20 @@ export default function ContactForm() {
             />
 
             <label>
+                WhatsApp Number (optional)
+                <input
+                    type="tel"
+                    name="whatsapp"
+                    placeholder="Your WhatsApp number"
+                />
+            </label>
+
+            <ValidationError
+                field="whatsapp"
+                errors={state.errors}
+            />
+
+            <label>
                 Subject
                 <select name="subject" defaultValue="" required>
                     <option value="" disabled>Select a subject</option>
