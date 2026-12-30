@@ -41,6 +41,40 @@ export default function ContactForm() {
             />
 
             <label>
+                Phone Number (optional)
+                <input
+                    type="tel"
+                    name="phone"
+                    autoComplete="tel"
+                    placeholder="Your phone number"
+                />
+            </label>
+
+            <ValidationError
+                field="phone"
+                errors={state.errors}
+            />
+
+            <label>
+                Subject
+                <select name="subject" defaultValue="" required>
+                    <option value="" disabled>Select a subject</option>
+                    <option>General Inquiry</option>
+                    <option>Product Information</option>
+                    <option>Pricing &amp; Subscription</option>
+                    <option>Technical Support</option>
+                    <option>Request a Demo</option>
+                    <option>Partnership</option>
+                    <option>Other</option>
+                </select>
+            </label>
+
+            <ValidationError
+                field="subject"
+                errors={state.errors}
+            />
+
+            <label>
                 Message
                 <textarea
                     name="message"
